@@ -33,5 +33,7 @@ Como, por enquanto, só temos o driver CSV ele é o padrão, então não precisa
 `>python3 ./exec.py -c minhaempresa -a /var/saida/meuarquivo.csv
 `
 
-#Considerações
+# Considerações
 A saida é um arquivo CNAB240 no padrão do Bradesco.
+
+
